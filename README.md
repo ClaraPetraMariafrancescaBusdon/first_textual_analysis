@@ -29,9 +29,13 @@ Then, I collected all of the work in a single file, and created the [text.txt](h
 ## Qualitative VS Quantitative analysis
 The file [analysis.md](https://github.com/ClaraPetraMariafrancescaBusdon/first_textual_analysis/blob/main/analysis.md) is divided into two parts:
 - **close reading**: it's dividied into two parts of its own, one about the themes and the key passages and the other about the analysis made from a more narratological point of view
-- **distant reading**: where I put some observations about the analysis of the short novel divided as the author did
+- **distant reading**: also divided in two parts, one about some considerations about the summary and the other about some considerations on the Relative Frequencies.
 
-During the close reading analysis, I managed to explore the ambience, the themes, the characters of the story one by one. In the file, I highlighted most of the main themes I think the author wanted to convey with this novel. I took my time to especially investigate the relationships that occur between the different characters, hoe it mutates during the story, and what Mrs. Blessingbourne, Mrs. Dyott and Colonel Voyt each represent. 
+During the **close reading analysis**, I managed to explore the ambience, the themes, the characters of the story one by one. In the file, I highlighted most of the main themes I think the author wanted to convey with this novel. I took my time to especially investigate the relationships that occur between the different characters, hoe it mutates during the story, and what Mrs. Blessingbourne, Mrs. Dyott and Colonel Voyt each represent. 
+
+In the **distant reading analysis**, other than adding the link to the Voyant Tools' analysis of the three parts of the text, I put some consoderatons about the Summary feature and the Relative Frequencies features. Some values were expected, like the second part being the most lenghty one. Others, like having a verb different from "said" in the most frequent words, really surprised me.
+
+Of course, for the detailed analysis, check the aforementioned file.
 
 ## Future improvements
 In the future, I'd like to experiment a new text division, this time made by me. In other repositories, I'd also like to make the textual analysis of some other interesting novels I found searching for James's short novel.
