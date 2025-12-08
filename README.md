@@ -1,7 +1,14 @@
 # first_textual_analysis
 Welcome back!
 
-This is my second repository on GitHub. If you want, you can also check out some initial experiments I did on [my first repository](https://github.com/ClaraPetraMariafrancescaBusdon/first_repository).
+This is my second repository on GitHub. You'll find three files:
+- **text.txt**
+- **analysis.md**
+- the omnipresent **READ.ME**
+
+I'll talk about them more in detail in the following paragraphs.
+
+If you want, you can also check out some initial experiments I did on [my first repository](https://github.com/ClaraPetraMariafrancescaBusdon/first_repository).
 
 ## Aim of research
 In this repository, I tried to analyse a short novel from both a ***close reading*** and a ***distant reading*** approach. I combined the two of them in order to obtain a deeper comprehension of the text.
@@ -24,6 +31,7 @@ The file [analysis.md]() is divided into two parts:
 - **close reading**: it's dividied into two parts of its own, one about the themes and the key passages and the other about the analysis made from a more narratological point of view
 - **distant reading**: where I put some observations about the analysis of the short novel divided as the author did
 
+During the close reading analysis, I managed to explore the ambience, the themes, the characters of the story one by one. In the file, I highlighted most of the main themes I think the author wanted to convey with this novel. I took my time to especially investigate the relationships that occur between the different characters, hoe it mutates during the story, and what Mrs. Blessingbourne, Mrs. Dyott and Colonel Voyt each represent. 
 
 ## Future improvements
 In the future, I'd like to experiment a new text division, this time made by me. In other repositories, I'd also like to make the textual analysis of some other interesting novels I found searching for James's short novel.
