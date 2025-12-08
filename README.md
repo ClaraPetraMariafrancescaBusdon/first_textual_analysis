@@ -20,3 +20,10 @@ As I did in [this previous exercise](https://github.com/ClaraPetraMariafrancesca
 Then, I collected all of the work in a single file, and created the [text.txt](https://github.com/ClaraPetraMariafrancescaBusdon/first_textual_analysis/blob/main/text.txt) file here on GitHub.
 
 ## Qualitative VS Quantitative analysis
+The file [analysis.md]() is divided into two parts:
+- **close reading**: it's dividied into two parts of its own, one about the themes and the key passages and the other about the analysis made from a more narratological point of view
+- **distant reading**: where I put some observations about the analysis of the short novel divided as the author did
+
+
+## Future improvements
+In the future, I'd like to experiment a new text division, this time made by me. In other repositories, I'd also like to make the textual analysis of some other interesting novels I found searching for James's short novel.
