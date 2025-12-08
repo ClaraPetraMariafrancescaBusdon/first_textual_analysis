@@ -30,3 +30,30 @@ Nonetheless, there are some exceptions, especially in the introductive and inter
 - in the third part, there is also an ellipses: between the end of the dialogue between Mrs. Dyott and Mrs. Blessingbourne and the start of  the dialogue between Mrs. Dyott and Colonel Voyt
 
 # Distant reading
+[Here](https://voyant-tools.org/?corpus=425fb19ffe8d29a233ccba4269a20821&panels=cirrus,reader,trends,summary,contexts&lang=en ) is the Voyant Tools software with the text of the short novel divided into three parts. 
+
+For the distant reading, I kept the author’s division in order to understand and study the aim of his division.
+
+## Summary
+
+First of all, the number of tokens (1358) is definitely higher than the number of *types* (1358). This indicates that the number of repetitions is high, but definitely well combined in the text. In fact, from the perspective gained from the close reading analysis, I expected to see a richer vocabulary variety.
+
+Then, observing the document length, the second part is the longest. This wasn’t surprising, since I defined the second part as the hearth of the short novel. In addition, this part is dominated by dialogue, which is in some sections brief, in others much longer.
+
+Another surprising consideration is that the second part, which is the longest as we just said, has a significantly lower vocabulary density than the other parts. This is quite surprising instead, but maybe it’s still related to the fact that it is a dialogue indeed, so some words, like “said” and “know”, were repeated frequently.
+
+Another interesting section is the "Average Word Per Sentence” one. In fact, since in the beginning there is a description of the weather and of the ambience where the two ladies are, it makes sense that the software recognises the first part has a slightly higher number of words per sentence (12.8) compared to the other two, especially to the second part (11.6, and this value is justifiable once again because of the dialogue in the second part)
+
+## Relative Frequencies
+
+Then, in order to compare the three parts, I analyse the Relative Frequencies of the corpus.
+
+The most frequent word in the corpus, and also in each section of the corpus, is **“mrs”**, which appeared 71 times. This is completely reasonable, because the characters that appeared the most are the two ladies, not the man.
+
+Then, surprisingly, the second word that appeared the most in all of the three sections as well is **"Dyott"**. Maybe it shouldn’t be as surprising, since in the first part and in the last part this character engages in a one on one dialogue with the other two characters of the story. But in the second part, she added only small phrases or observations during the conversation, and was mostly ignored. Maybe I got affected by the story, and ended up ignoring this character as well? But once again, reading the text again, even if Mrs. Dyott doesn’t talk as much, she is mentioned several times, even if it’s just for mentioning her gazing in the fire once more.
+
+Then, in the first part of the short novel the name **“Maud”** appears frequently, almost as showing how much time she actually spent talking to Mrs. Dyott, and how much the other two characters were talking about her. In the second part, it is slightly more frequent than “Voyt”, which was not so frequent in the first section (value of Relative Frequencies: less than 0.0009). Than, in the last part, “Maud is mentioned a number of times slightly more numerous than “Voyt” (the less frequent word among the most frequent words in the last part), but still less than “know”
+
+Talking about **“Voyt”**, and excluding what we just said about him in part one and three, it’s interesting that he is mentioned a number of times slightly more numerous than “Maud”. This may be seen almost as if his desire to see the reactions of Mrs. Blessingbourne by his words, combined with the lady’s desire not to talk about some of her deepest thoughts made him reach that position in the Relative Frequencies graphic.
+
+The last consideration goes to the word **“know”**. In the previous experiments I did with Voyant Tools, if there was a verb as the most frequent word, it was generally “said”. But this time, maybe because of the frequent questions by Mrs. Blessingbourne, maybe because of her answers to Colonel Voyt questions, the verb  “know” (21) this time appeared more times than “said” (20). The most interesting thing is that the verb is represented with a higher Relative Frequency compared to “Maud” and “Voyt”, almost as if the knowing of Mrs. Dyott prevailed on the relation between the other two characters.
